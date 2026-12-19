@@ -1,8 +1,8 @@
 # Deny Everything: The Cat on the Keyboard
 
 [![make.fun competition](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7.svg)](https://make.fun/competitions/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
-[![rank](https://make.fun/badge/tongsang199712-cyber/makefun-cat-keyboard-a826e7-r2/rank.svg)](https://make.fun/competitions/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
-[![reward](https://make.fun/badge/tongsang199712-cyber/makefun-cat-keyboard-a826e7-r2/reward.svg)](https://make.fun/competitions/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![rank](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/tongsang199712-cyber/makefun-cat-keyboard-a826e7-r2/rank.svg)](https://make.fun/competitions/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
+[![reward](https://make.fun/badge/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7/tongsang199712-cyber/makefun-cat-keyboard-a826e7-r2/reward.svg)](https://make.fun/competitions/u-jackxyz72-deny-everything-the-cat-on-the-keyboard-ffa826e7)
 
 Entry for the make.fun picture bounty "Deny Everything: The Cat on the
 Keyboard": one frame of a cat caught on the keyboard mid-crime.
